@@ -9,7 +9,7 @@
                     <div class="w-9 h-9 bg-gradient-to-br from-primary-400 to-primary-600 rounded-xl flex items-center justify-center">
                         <i data-lucide="brain-circuit" class="w-5 h-5 text-white"></i>
                     </div>
-                    <span class="text-lg font-bold text-white tracking-tight">Major<span class="text-primary-400">Prediction</span></span>
+                    <span class="text-lg font-bold text-white tracking-tight leading-tight">Prediksi<br><span class="text-primary-400">Jurusan</span></span>
                 </a>
                 <p class="text-sm leading-relaxed text-gray-500">
                     Sistem Prediksi Kelompok Jurusan berbasis Data Mining menggunakan algoritma Decision Tree C4.5.
@@ -37,7 +37,7 @@
         </div>
 
         <div class="mt-12 pt-8 border-t border-gray-800 flex flex-col sm:flex-row items-center justify-between gap-4">
-            <p class="text-xs text-gray-600">&copy; {{ date('Y') }} Major Prediction. Seluruh hak dilindungi.</p>
+            <p class="text-xs text-gray-600">&copy; {{ date('Y') }} Prediksi Jurusan. Seluruh hak dilindungi.</p>
             <p class="text-xs text-gray-600">Sistem Prediksi Kelompok Jurusan</p>
         </div>
     </div>

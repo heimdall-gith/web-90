@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Sistem Prediksi Kelompok Jurusan berbasis Data Mining menggunakan algoritma Decision Tree C4.5">
 
-    <title>@yield('title', 'Major Prediction — Sistem Prediksi Kelompok Jurusan')</title>
+    <title>@yield('title', 'Prediksi Jurusan — Sistem Prediksi Kelompok Jurusan')</title>
 
     {{-- Google Fonts: Inter --}}
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,13 +21,19 @@
 </head>
 <body class="font-sans antialiased text-gray-800 bg-white">
 
-    @include('partials.navbar')
+    @if(request()->routeIs('student.*'))
+        @include('partials.student-navbar')
+    @else
+        @include('partials.navbar')
+    @endif
 
     <main>
         @yield('content')
     </main>
 
-    @include('partials.footer')
+    @if(!request()->routeIs('student.*'))
+        @include('partials.footer')
+    @endif
 
     <script>
         document.addEventListener('DOMContentLoaded', () => {

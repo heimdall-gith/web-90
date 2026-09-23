@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Major Prediction — Sistem Prediksi Kelompok Jurusan')
+@section('title', 'Prediksi Jurusan — Sistem Prediksi Kelompok Jurusan')
 
 @section('content')
 
@@ -45,7 +45,7 @@
 
                 {{-- Buttons --}}
                 <div class="flex flex-col sm:flex-row gap-3">
-                    <a href="#cta" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold text-white bg-primary-600 hover:bg-primary-700 rounded-2xl shadow-lg shadow-primary-200 hover:shadow-xl hover:shadow-primary-300 hover:-translate-y-0.5 transition-all duration-300">
+                    <a href="{{ route('student.login') }}" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold text-white bg-primary-600 hover:bg-primary-700 rounded-2xl shadow-lg shadow-primary-200 hover:shadow-xl hover:shadow-primary-300 hover:-translate-y-0.5 transition-all duration-300">
                         Mulai Prediksi
                         <i data-lucide="arrow-right" class="w-4 h-4"></i>
                     </a>
@@ -362,7 +362,7 @@
                 <p class="text-primary-100 max-w-md mx-auto mb-8">
                     Mulai proses prediksi dan temukan kelompok jurusan yang paling sesuai dengan profil akademik serta minat dan bakatmu.
                 </p>
-                <a href="#cta" class="inline-flex items-center gap-2 px-8 py-4 text-sm font-bold text-primary-700 bg-white hover:bg-primary-50 rounded-2xl shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300">
+                <a href="{{ route('student.login') }}" class="inline-flex items-center gap-2 px-8 py-4 text-sm font-bold text-primary-700 bg-white hover:bg-primary-50 rounded-2xl shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300">
                     <i data-lucide="rocket" class="w-5 h-5"></i>
                     Mulai Prediksi
                 </a>

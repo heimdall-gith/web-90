@@ -13,6 +13,7 @@ class DatabaseSeeder extends Seeder
             PredictionCategorySeeder::class,
             SubjectSeeder::class,
             QuestionSeeder::class,
+            MlModelSeeder::class,
         ]);
     }
 }

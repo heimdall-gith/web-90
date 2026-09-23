@@ -9,7 +9,11 @@ class Question extends Model
 {
     use HasFactory;
 
-    protected $fillable = ['code', 'question', 'category', 'indicator', 'order'];
+    protected $fillable = ['code', 'question', 'category', 'indicator', 'order', 'is_active'];
+
+    protected $casts = [
+        'is_active' => 'boolean',
+    ];
 
     public function answers()
     {
